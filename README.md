@@ -4,9 +4,9 @@ RoadHeat visualises pedestrian movement on the Tietgensgade bridge in Copenhagen
 
 ## Open the Unity project
 
-1. In Unity Hub select **Add project from disk** and open `RoadHeatUnity`. The project was developed with Unity **6000.5.3f1**.
-2. Open `Assets/RoadHeat/RoadHeat.unity` for standard playback or `Assets/RoadHeatWind/WindRoad.unity` for camera-motion compensation. With no data selected, the project provides a synthetic demo.
-3. For an existing run, select **RoadHeat** or **WindRoad** in the Hierarchy. In the Inspector, set **Data Root** to the absolute path of your `unity_data` directory. **Specific Run** can select a particular completed export. For the wind scene select its job directory containing `motion.csv`. Press **Play**.
+1. In Unity Hub select Add project from disk and open RoadHeatUnity. The project was developed with Unity 6000.5.3f1.
+2. Open Assets/RoadHeat/RoadHeat.unity for standard playback or Assets/RoadHeatWind/WindRoad.unity for camera-motion compensation. With no data selected, the project provides a synthetic demo.
+3. For an existing run, select RoadHeat or WindRoad in the Hierarchy. In the Inspector, set Data Root to the absolute path of your unity_data directory. Specific Run can select a particular completed export. For the wind scene select its job directory containing motion.csv. Press Play.
 4. Scrub or pause to inspect road IDs at a particular frame. **Final heat** displays the entire selected interval in **Camera** or **Top view**. **Export PNG + CSV** writes the images, trajectory data and settings to a timestamped export folder.
 
 ## Process the recording on Windows
