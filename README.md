@@ -1,6 +1,6 @@
 # RoadHeat
 
-The RoadHeat project visualises irregular pedestrian road crossings on the Tietgensgade bridge in Copenhagen. A Python exporter tracks people in a video recording captured by a stationary camera. Unity then counts each pedestrian with a unique ID once when the bottom edge of their bounding box enters the counting zone. The heatmaps from the camera perspective and the top-down view show the areas of the roadway where the highest number of pedestrians crossed throughout the entire observation period. If a pedestrian remains stationary on the roadway, this does not increase the intensity of the heatmap at that location.
+The RoadHeat project visualises irregular pedestrian road crossings on the Tietgensgade bridge in Copenhagen. A Python exporter tracks people in a video recording captured by a stationary camera. Unity counts each unique track ID once, when the bottom centre of its bounding box first touches or is inside the counting zone. The heatmaps from the camera perspective and the top-down view show the areas of the roadway where the highest number of pedestrians crossed throughout the entire observation period. If a pedestrian remains stationary on the roadway, this does not increase the intensity of the heatmap at that location.
 
 ## Open the Unity project
 
