@@ -48,8 +48,6 @@ custom_tracker.yaml
 docs/calibration/Tietgensgade_Koerebane_DA.png
 docs/third-party/Ultralytics-AGPL-3.0.txt
 docs/user-testing/README.md
-docs/user-testing/protocol/RoadHeat_User_Test.docx
-docs/user-testing/protocol/RoadHeat_User_Test.pdf
 docs/user-testing/reports/RoadHeat_UserTest_EN.docx
 environment-win64.yml
 export_unity.py

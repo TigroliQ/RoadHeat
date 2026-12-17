@@ -26,7 +26,7 @@ The original C0027.MP4 is supplied separately. The repository includes both orig
 | [Tracking test](results/tracking-test/) | Recorded 750-frame diagnostic summary and four comparison images from 01:10. Its 72 distinct tracker IDs cover the whole frame. Unity applies the roadway boundary separately. |
 | [Results](results/) | Guide to the full field export and the source of each result. |
 | [Calibration](docs/calibration/) | Camera-to-aerial check and the roadway boundary figures. |
-| [User study](docs/user-testing/) | User test report and moderator guide. |
+| [User study](docs/user-testing/) | User test report. |
 
 Unity maps on-road footpoints to the road plane with a homography. The aerial image is a north-up Esri World Imagery view of Tietgensgade (Denmark_2012). The ten preset reference-point pairs are approximate. A single pedestrian can acquire multiple tracker IDs after an interruption.
 
