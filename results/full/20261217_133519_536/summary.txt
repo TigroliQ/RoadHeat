@@ -1,0 +1,14 @@
+ESTIMATED
+Distinct IDs on road: 330
+On-road samples: 13984
+Removed IDs: 0
+Outside map: 10
+Each visible ID is counted once, including first sightings on the road.
+Footpoint = bottom center of person box. Only on-road observations are used.
+Heat = local number of distinct IDs with Gaussian falloff, relative scale per view.
+Track IDs can split or switch. Rider flags are approximate. No position accuracy is implied.
+Manual road check: True
+Esri World Imagery  /  Denmark_2012  /  © Esri and its licensors
+Camera compensation ON | aligned 51991/52452 frames | skipped 461 | 11 points outside reference
+Selected interval: source frames 0..52451
+foot_x_px and foot_y_px are in the saved reference frame. 6808 observations omitted because camera registration was unavailable.

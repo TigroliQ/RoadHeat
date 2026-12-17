@@ -1,0 +1,22 @@
+{
+  "source": "C0027.MP4",
+  "rawRun": "C0027_20261215_022506_029023",
+  "startFrame": 0,
+  "frames": 52452,
+  "referenceFrame": 1750,
+  "framesAligned": 51991,
+  "skippedFrames": 461,
+  "coverage": 0.9912110119728513,
+  "seconds": 735.39,
+  "framesPerSecond": 71.33,
+  "workWidth": 960,
+  "holdoutMedianBeforePx": 57.33855914298123,
+  "holdoutMedianAfterPx": 0.5188850538837321,
+  "farHoldoutFrames": 15759,
+  "farHoldoutMedianBeforeAfterPx": [
+    56.65657430491943,
+    0.8025091268110105
+  ],
+  "comparisonFrame": 4295,
+  "method": "each frame to the saved reference, similarity with RANSAC and held-out checks"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "startFrame": 0,
+  "frames": 52452,
+  "width": 1920,
+  "height": 1080,
+  "referenceFrame": 1750,
+  "imgsz": 1280,
+  "source": "C0027.MP4",
+  "cameraKey": "edc1ee5a64e3b2a0",
+  "status": "completed",
+  "riderCheck": true,
+  "fps": 25.0
+}
