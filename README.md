@@ -18,7 +18,6 @@ The original C0027.MP4 is supplied separately. The repository includes both orig
 3. Run **01_TEST.cmd** for the 01:00–01:30 clip, or **02_FULL.cmd** for the whole recording. Data is written to `unity_data` inside the checkout.
 4. Run **03_WIND_TEST.cmd** or **04_WIND_FULL.cmd** on the matching completed tracking export. This stage reuses the saved IDs and reads the source video to estimate camera motion. To use a previous data directory, set `ROADHEAT_DATA` to its full path before starting the wind command.
 
-The original Russian guides are [START_RU.txt](START_RU.txt) and [Ветер_Инструкция.txt](Ветер_Инструкция.txt). Their absolute paths describe the original workstation. [START-HERE.txt](START-HERE.txt) covers the standalone tracking and distance diagnostics.
 
 ## Results and study materials
 
