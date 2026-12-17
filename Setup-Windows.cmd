@@ -18,7 +18,7 @@ if errorlevel 1 goto failed
 call "%YOLO_CONDA%" run --no-capture-output --prefix "%ENV%" python -B "%~dp0check_environment.py"
 if errorlevel 1 goto failed
 echo.
-echo Setup verified. Run Run-Far-Test.cmd or follow START-HERE.txt.
+echo Setup verified. Run Run-Far-Test.cmd or follow README.md.
 pause
 exit /b 0
 :failed
